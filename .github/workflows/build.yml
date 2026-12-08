@@ -27,11 +27,12 @@ jobs:
           gradle-version: '9.2.1'
 
       - name: Build plugin
+        working-directory: ./HexoriaBridge
         run: gradle --no-daemon clean build
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
           name: HexoriaBridge-0.1.0
-          path: build/libs/*.jar
+          path: HexoriaBridge/build/libs/*.jar
           if-no-files-found: error
