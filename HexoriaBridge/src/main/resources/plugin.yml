@@ -1,0 +1,16 @@
+name: HexoriaBridge
+version: '${version}'
+main: com.hexoria.bridge.HexoriaBridge
+api-version: '26.1'
+authors: [Hexoria Network]
+description: Bridge toolkit and Java resource-pack diagnostics for Geyser servers.
+softdepend: [Geyser-Spigot, floodgate, Floodgate]
+commands:
+  hbridge:
+    description: HexoriaBridge management command
+    usage: /hbridge <status|scan>
+    permission: hexoriabridge.admin
+permissions:
+  hexoriabridge.admin:
+    description: Allows administration of HexoriaBridge
+    default: op

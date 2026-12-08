@@ -1,0 +1,9 @@
+# HexoriaBridge - configuração inicial
+diagnostics:
+  enabled: true
+
+packs:
+  input-folder: packs
+  output-folder: output
+
+# A conversão real Java -> Bedrock será adicionada nas próximas versões.
